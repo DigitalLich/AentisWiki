@@ -129,40 +129,59 @@ const CODEX_DATA = {
                 children: {
                     "Gladian Church": { type: "link", href: "/html/culture/religion/gladian-church.html" },
                     "Solar Faith": { type: "link", href: "/html/culture/religion/solar-faith.html" },
-                }
-            }
-        }
+                },
+            },
+        },
     },
     "Geo & Org": {
         type: "folder",
         children: {
-            "Eusacix": {
-                type: "folder",
+            "Places": {
+            type: "folder",
                 children: {
-                    "Hestein Empire": {
+                    "Eusacix": {
                         type: "folder",
                         children: {
-                            "Factions": {
+                            "Hestein Empire": {
                                 type: "folder",
-                                children: {}
+                                children: {
+                                    "Hestein Empire": { type: "link", href: "/html/georg/eusacix/hestein-empire.html" }
+                                },
                             },
-                            "Titles": {
-                                type: "folder",
-                                children: {}
-                            },
-                            "Hestein Empire": { type: "link", href: "/html/georg/eusacix/hestein-empire.html" }
                         }
                     },
-                }
+                    "Continents": { type: "link", href: "/continents.html" }
+                },
             },
-            "Continents": { type: "link", href: "/continents.html" }
-        }
+            "Factions (WIP)": {
+                type: "folder",
+                children: {
+                },
+            },    
+        },
+    },
+    "History (WIP)": {
+        type: "folder",
+        children: { },
+    },
+    "Folk (WIP)": {
+        type: "folder",
+        children: {
+            "PCs": {
+                type: "folder",
+                children: { },
+            },
+            "NPCs": {
+                type: "folder",
+                children: { },
+            },
+        },
     },
     "Data": {
         type: "folder",
         children: {
             "Calendar": { type: "link", href: "/html/data/calendar.html" },
-        }
+        },
     },
     "Author's Notes": {
         type: "folder",
@@ -171,10 +190,10 @@ const CODEX_DATA = {
                 type: "folder",
                 children: {
                     "Reading Fantasy Genre": { type: "link", href: "/html/blog/reading-fantasy-genre.html" },
-                }
+                },
             },
             "About": { type: "link", href: "/about.html" }
-        }
+        },
     },
     "Welcome": { type: "link", href: "/index.html" }
 };
