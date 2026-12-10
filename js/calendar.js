@@ -17,20 +17,20 @@ const aentisCalendar = {
     // Historical events
     events: {
         "750-Mane-1": {
-            title: "Beginning of the 750th Year",
-            desc: "The start of a new cycle in the Era of Equilibrium, celebrated with grand festivals."
+            title: "Title Sample Event",
+            desc: "Sample Sample Sample..."
         },
         "750-Solis-15": {
-            title: "Festival of Sunreach",
-            desc: "Honoring the longest day of the Aentian calendar. Citizens feast under banners of gold and white."
+            title: "Title Sample Event",
+            desc: "Sample Sample Sample..."
         },
         "748-Tibus-40": {
-            title: "End of the War of Mists",
-            desc: "A peace treaty was signed, ending decades of conflict among the mist-covered isles."
+            title: "Title Sample Event",
+            desc: "Sample Sample Sample..."
         },
         "746-Mirtes-12": {
-            title: "Birth of Allen II Hestein",
-            desc: "The future Emperor of the Hestein Empire was born in the royal city of Roseward."
+            title: "Title Sample Event",
+            desc: "Sample Sample Sample..."
         }
     },
 
