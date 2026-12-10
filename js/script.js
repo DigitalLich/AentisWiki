@@ -150,7 +150,7 @@ const CODEX_DATA = {
                             },
                         }
                     },
-                    "Continents": { type: "link", href: "/continents.html" }
+                    "Continents": { type: "link", href: "/html/georg/continents.html" }
                 },
             },
             "Factions (WIP)": {
@@ -167,11 +167,11 @@ const CODEX_DATA = {
     "Folk (WIP)": {
         type: "folder",
         children: {
-            "PCs": {
+            "PCs (WIP)": {
                 type: "folder",
                 children: { },
             },
-            "NPCs": {
+            "NPCs (WIP)": {
                 type: "folder",
                 children: { },
             },
@@ -192,10 +192,10 @@ const CODEX_DATA = {
                     "Reading Fantasy Genre": { type: "link", href: "/html/blog/reading-fantasy-genre.html" },
                 },
             },
-            "About": { type: "link", href: "/about.html" }
+            "About": { type: "link", href: "/html/blog/about.html" }
         },
     },
-    "Welcome": { type: "link", href: "/index.html" }
+    "Welcome": { type: "link", href: "/html/blog/index.html" }
 };
 
 /*  -----------------------------------------
